@@ -1,0 +1,21 @@
+Python 3.10.11 | scikit-learn 1.7.2 | NumPy 2.2.6 | pandas 2.3.3
+
+> python -B laboratorio_6.py
+Observaciones 372 Anomalias detectadas 15
+     frecuencia      valor
+68    -6.257573  -8.538461
+276   -2.122912  11.903835
+278   -0.773204   7.613837
+305   -5.945063  -8.435152
+360    6.574945  -1.466917
+
+> python -B evidencias/clase_06/laboratorio_6_experimentos.py
+Semilla 42 | filas 372 | originales 360 | inyectadas 12
+0.04 | 100 | alertas 15 | inyectadas 11 | originales 4 | nuevas 0 | retiradas 0
+Indices: [68, 276, 278, 305, 360, 361, 362, 363, 364, 366, 367, 368, 369, 370, 371]
+0.02 | 100 | alertas 8 | inyectadas 8 | originales 0 | nuevas 0 | retiradas 7
+Indices: [361, 362, 363, 364, 367, 368, 370, 371]
+0.08 | 100 | alertas 30 | inyectadas 11 | originales 19 | nuevas 15 | retiradas 0
+Indices: [4, 30, 68, 110, 122, 160, 167, 186, 197, 216, 276, 278, 287, 294, 299, 305, 329, 330, 340, 360, 361, 362, 363, 364, 366, 367, 368, 369, 370, 371]
+0.04 | 200 | alertas 15 | inyectadas 11 | originales 4 | nuevas 1 | retiradas 1
+Indices: [167, 276, 278, 305, 360, 361, 362, 363, 364, 366, 367, 368, 369, 370, 371]
